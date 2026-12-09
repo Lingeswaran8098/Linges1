@@ -1,2 +1,33 @@
+1.what is oops?
+  oops stand for opject oriented programming
+  oop is a paradiagm based on object and classes
 
-lingesvaran lnga
+ 2. class ?
+    class is a blue print for creating objact
+    it contains variable and method
+
+ 3.object?
+    object is an instance of class it represent attributes and method
+
+ 4.constructor?
+    constructor is an initialize an object 
+    we can use__init__
+    it is automatically called when the object is created
+
+
+5. self?
+    self refer to the current object
+    self refer to the instance variable and method
+
+6.oops has four pillairs?
+    Encapsulation
+    polimorphism
+    inheritance
+    abstraction
+
+7.Encapsulation?   
+  encapsulation means wrapping data and method together into a single unit 
+  it help protect data from direct access     
+
+           
+
